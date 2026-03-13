@@ -77,7 +77,7 @@ To reuse only the auth layer in an existing React app:
 
 ## Scripts
 
-- `npm run dev` — start dev server
+- `npm run dev` — start dev server (serves at **http://localhost:5173**)
 - `npm run build` — production build
 - `npm run preview` — preview production build
 
